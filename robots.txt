@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://logosworshipcenter.github.io/sitemap.xml
